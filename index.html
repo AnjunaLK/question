@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nipun, Will You Be My Valentine?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <header class="hero section">
+    <div class="hero-content">
+      <p class="tag">For my favorite engineer 💛</p>
+      <h1>Nipun, this scroll is a little love algorithm just for you.</h1>
+      <p>
+        As you move down, flowers bloom one by one—because every moment with you opens into something brighter.
+      </p>
+      <button id="audioButton" class="audio-btn">▶ Start “Enchanted”</button>
+      <p class="audio-note">(Tap once so the song can keep playing while you scroll)</p>
+    </div>
+    <div class="portrait-card">
+      <div class="portrait"></div>
+      <div class="portrait-details">
+        <h2>Nipun</h2>
+        <p>Brilliant engineer. Gentle heart. Golden coffee-brown glow.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="garden section" id="garden">
+      <h2>Blooming for you 🌸</h2>
+      <p>Every scroll coaxes another flower into life.</p>
+      <div class="flower-field" id="flowerField"></div>
+    </section>
+
+    <section class="section love-note">
+      <h2>You build things with logic. You make me feel magic.</h2>
+      <p>
+        You see the world like an engineer—layer by layer, system by system—
+        and still somehow leave room for wonder. Watching you think is poetry.
+      </p>
+      <div class="chip-row" aria-hidden="true">
+        <span>⚙️</span><span>💻</span><span>🔩</span><span>✨</span><span>🫶</span>
+      </div>
+    </section>
+
+    <section class="section finale" id="finale">
+      <h2>Keep scrolling... one last surprise is waiting 💐</h2>
+      <div class="progress-wrap">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="bouquet-pop" id="bouquetPop" aria-live="polite">
+    <div class="bouquet" aria-hidden="true">
+      <span class="bloom b1"></span>
+      <span class="bloom b2"></span>
+      <span class="bloom b3"></span>
+      <span class="bloom b4"></span>
+      <span class="bloom b5"></span>
+      <span class="stem"></span>
+    </div>
+    <h2>Nipun, will you be my Valentine? ❤️</h2>
+    <p>
+      If you say yes, I promise endless affection, dramatic romance,
+      and emotionally overclocked devotion.
+    </p>
+  </div>
+
+  <iframe
+    id="enchantedPlayer"
+    src="https://www.youtube.com/embed/fvg01nA9k4Q?enablejsapi=1&autoplay=0&loop=1&playlist=fvg01nA9k4Q"
+    title="Enchanted by Taylor Swift"
+    allow="autoplay; encrypted-media"
+    referrerpolicy="strict-origin-when-cross-origin"
+    loading="lazy"
+  ></iframe>
+
+  <script src="script.js"></script>
+</body>
+</html>
